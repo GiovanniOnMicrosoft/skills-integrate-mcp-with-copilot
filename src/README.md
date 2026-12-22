@@ -5,7 +5,15 @@ A super simple FastAPI application that allows students to view and sign up for 
 ## Features
 
 - View all available extracurricular activities
-- Sign up for activities
+- Sign up for activities as a teacher
+- View participants without logging in
+
+## Teacher access
+
+Set `TEACHER_USERNAME` and `TEACHER_PASSWORD` in the server environment to enable
+teacher login and activity management. Do not commit credentials to the
+repository. For deployment, provide these values through a secret manager and
+serve the application over HTTPS.
 
 ## Getting Started
 
